@@ -1,17 +1,30 @@
-# Future Self Scanner
+Future Self Scanner 🚀
 
-A simple Python project that predicts a future career path based on:
-- Goal
-- Daily study hours
-- Consistency
+Future Self Scanner is a Python-based interactive project that analyzes a user's goals, daily effort, and consistency to generate a personalized future career prediction.
 
-## Features
-- Skill growth meter
-- Success chance calculation
-- Future timeline
-- Personalized advice
+Features
 
-## Run
+- Career role prediction
+- Success probability estimation
+- Skill growth tracking
+- Consistency analysis
+- Future development timeline
+- Personalized recommendations
 
-```bash
+Technologies Used
+
+- Python
+- Time Module
+- Random Module
+
+How to Run
+
 python future_predictor.py
+
+Purpose
+
+This project was developed to practice Python fundamentals including user input handling, conditional statements, functions, loops, and basic decision-making logic while creating an engaging user experience.
+
+Author
+
+Abhishek Kumar
